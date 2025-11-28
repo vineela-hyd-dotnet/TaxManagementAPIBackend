@@ -1,0 +1,6 @@
+@TaxManagementAPIBackend_HostAddress = http://localhost:5291
+
+GET {{TaxManagementAPIBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
